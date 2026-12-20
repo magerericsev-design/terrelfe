@@ -1,11 +1,26 @@
 # Cockpit Solaire Albi — V2
 
+## Essayer la démo Windows
 
-> **Dépôt public — code et documentation uniquement.** Les configurations privées, jetons, archives, journaux, mesures de consommation et données réelles de la maison ne sont pas fournis. Pour utiliser le projet localement, il faut renseigner ses propres identifiants à partir de `config.example.json` et produire ses propres données. Les fichiers générés (`data.js`, `linky-data.js`, `apsystems-data.js`) sont volontairement exclus. Les exemples du README peuvent décrire des fichiers présents uniquement dans l'installation personnelle.
+**Version publique 3.0.0 (octobre 2026) — données fictives, sans compte ni clé API.**
+
+**[Télécharger le ZIP Windows (93,9 Mo)](https://github.com/magerericsev-design/terrelfe/releases/download/v3.0.0-windows-public/CockpitSolaire-Windows-public-3.0.0.zip)** · [Page de la version et somme de contrôle](https://github.com/magerericsev-design/terrelfe/releases/tag/v3.0.0-windows-public)
+
+1. Décompresser l'archive en entier.
+2. Lancer `CockpitSolaire.exe` en conservant le dossier `CockpitData` à côté.
+3. Microsoft WebView2 doit être disponible sur Windows ; le runtime Python est inclus.
+
+Cette version de démonstration comporte un classeur fictif, une base neuve et une configuration vide. Elle est distincte de l'installation personnelle et de ses évolutions ultérieures.
+
+[Guide Windows public : installation, contrôles et limitations](WINDOWS_PUBLIC.md).
+
+> **Branche principale — code et documentation.** Les configurations privées, jetons, archives, journaux, mesures de consommation et données réelles de la maison ne sont pas fournis. Pour utiliser le projet localement, il faut renseigner ses propres identifiants à partir de `config.example.json` et produire ses propres données. Les fichiers générés (`data.js`, `linky-data.js`, `apsystems-data.js`) sont volontairement exclus. Les exemples du README peuvent décrire des fichiers présents uniquement dans l'installation personnelle.
 
 Dashboard local de suivi énergétique et photovoltaïque de la maison. La V2 conserve l'architecture d'origine — **Excel → génération Python → site HTML statique** — et la fiabilise : corrections de formules, contrôle automatique, projection saisonnalisée, séparation des deux installations photovoltaïques, contexte piscine, lecture énergétique annuelle et documentation des estimations.
 
-## Démarrage rapide
+## Démarrage rapide — installation personnelle (V2)
+
+Les instructions ci-dessous documentent l'environnement local historique. Les scripts et fichiers privés cités peuvent être absents de cette branche publique. Pour essayer l'application sans configuration, utiliser le ZIP de démonstration en haut de page.
 
 ### Consulter le cockpit avec Linky
 Double-cliquer sur :
@@ -33,7 +48,7 @@ Le processus :
 
 Pour régénérer sans ouverture automatique, utiliser `regenerer-site.cmd`.
 
-## Structure
+## Structure de l'installation locale
 
 - `KWH.xlsx` — source de données et calculs historiques.
 - `site/` — dashboard autonome (`index.html`, `app.js`, `styles.css`, données générées).
